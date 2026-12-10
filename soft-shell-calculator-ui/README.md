@@ -9,6 +9,7 @@ VIKTOR web application for analysing RPD (Resistance Pile Drilling) measurements
 - **Interactive views**: summary data view, pile-level result table, diameter histogram, and per-pile resistance + cross-section plots.
 - **Validation tab**: exclude individual piles before export.
 - **Export**: download a zip with CSV, JSON and HTML pile reports for all walls.
+- **About tab**: credits and contact details for the project partners.
 
 ## Project structure
 
@@ -72,3 +73,4 @@ uv run pytest
 3. Select a retaining wall and pile to inspect individual results.
 4. **Validatie tab** – optionally exclude piles from the export.
 5. **Resultaten tab** – download the full export (CSV + JSON + HTML per wall).
+6. **Over deze app tab** – view project credits and contact details.

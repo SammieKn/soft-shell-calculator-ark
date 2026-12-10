@@ -114,3 +114,43 @@ class Parametrization(vkt.Parametrization):
     tab_resultaten.status = vkt.Text(
         "Gebruik de uitvoerviews rechts om de samenvatting en het paaloverzicht te bekijken."
     )
+
+    tab_over = vkt.Tab("Over deze app")
+    tab_over.inleiding = vkt.Text(
+        "## Over de Soft Shell Calculator\n"
+        "De Soft Shell Calculator analyseert meetgegevens van houten funderingspalen "
+        "op basis van recipodrillmetingen. Het bepaalt de zachte schil aan de ingang "
+        "en uitgang en bepaalt zo de gezonde houtdiameter."
+    )
+    tab_over.logo_tu_delft = vkt.Image(
+        "logo_tu_delft.png", align="left", max_width=150, flex=25
+    )
+    tab_over.tu_delft = vkt.Text(
+        "### TU Delft\n"
+        "TU Delft heeft het algoritme ontwikkeld waarop de calculator is gebaseerd.\n\n"
+        "Vragen over de theorie of verder onderzoek: "
+        "G. Pagella — [G.Pagella@tudelft.nl](mailto:G.Pagella@tudelft.nl).",
+        flex=75,
+    )
+    tab_over.logo_arcadis = vkt.Image(
+        "logo_arcadis.png", align="left", max_width=150, flex=25
+    )
+    tab_over.arcadis = vkt.Text(
+        "### Arcadis\n"
+        "Arcadis heeft de oorspronkelijke broncode van TU Delft omgezet naar een "
+        "robuustere implementatie en een gebruikersinterface in VIKTOR ontwikkeld.\n\n"
+        "Vragen over de code: "
+        "Sammie Knoppert — [sammie.knoppert@arcadis.com](mailto:sammie.knoppert@arcadis.com).",
+        flex=75,
+    )
+    tab_over.logo_gemeente_amsterdam = vkt.Image(
+        "logo_gemeente_amsterdam.png", align="left", max_width=150, flex=25
+    )
+    tab_over.gemeente_amsterdam = vkt.Text(
+        "### Gemeente Amsterdam\n"
+        "Gemeente Amsterdam is de financier van het onderzoek en heeft bijgedragen "
+        "aan de uitvoering en begeleiding van de onderzoeken.\n\n"
+        "Intern contactpersoon: "
+        "[l.neijzing@amsterdam.nl](mailto:l.neijzing@amsterdam.nl).",
+        flex=75,
+    )
